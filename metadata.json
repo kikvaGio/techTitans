@@ -1,0 +1,6 @@
+{
+  "name": "Gorilla Tech",
+  "description": "Gorilla Tech builds high-impact mobile and web applications, AI solutions, process automation and digitalization strategy for modern businesses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
